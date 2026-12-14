@@ -24,8 +24,15 @@ export type CourseCategory =
 export interface ExtensionCourse {
   id: string;
   title: string;
+  description?: string;
   dates: string;
-  academicYear: '2021–2022' | '2022–2023' | '2023–2024' | '2024–2025' | '2025–2026';
+  academicYear:
+    | '2021–2022'
+    | '2022–2023'
+    | '2023–2024'
+    | '2024–2025'
+    | '2025–2026'
+    | '2026–2027';
   category: Exclude<CourseCategory, 'Todos'>;
 }
 
@@ -61,7 +68,7 @@ export const CAREER_METRICS = [
     detail: 'Grado en Ciencias Jurídicas de las AA. PP. (1.º–2.º)',
   },
   {
-    value: '30',
+    value: '31',
     label: 'Cursos de Extensión UNED',
     detail: 'Realizados entre 2021 y 2026',
   },
@@ -185,6 +192,15 @@ export const EDUCATION_ITEMS: EducationItem[] = [
 ];
 
 export const EXTENSION_COURSES: ExtensionCourse[] = [
+  // 2026–2027
+  {
+    id: 'c-26-1',
+    title: 'Fotografía digital',
+    description: 'Conceptos básicos en fotografía, edición y revelado digital',
+    dates: '22/10/2026-17/12/2026',
+    academicYear: '2026–2027',
+    category: 'Fotografía',
+  },
   // 2025–2026
   {
     id: 'c-25-4',
@@ -408,6 +424,7 @@ export interface OtherCourse {
   id: string;
   provider?: string;
   title: string;
+  description?: string;
   dates: string;
   year: string;
 }
@@ -417,13 +434,17 @@ export const OTHER_COURSES: OtherCourse[] = [
     id: 'adecco-seim-2026',
     provider: 'ADECCO - SEIM',
     title: 'CURSO DE ALFABETIZACIÓN DIGITAL',
+    description: 'IA, herramientas ofimáticas y búsqueda de empleo',
     dates: '20/10/2026 al 26/11/2026',
     year: '2026',
   },
   {
     id: 'digitalizacion-organizaciones-2026',
+    provider: 'Diputación Foral de Gipuzkoa - TaPuntu',
     title: 'Digitalización de organizaciones 2026',
-    dates: 'Octubre - Diciembre',
+    description:
+      'Asociación digitalmente inteligente, comunicación inteligente e identidad digital, creación de contenido, redes sociales y comunicación digital, relación digital con socias/os y fidelización, gestión digital de la organización e Inteligencia artificial en el trabajo',
+    dates: '06/10/2026 al 03/12/2026',
     year: '2026',
   },
 ];

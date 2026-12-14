@@ -24,6 +24,7 @@ const CATEGORIES: CourseCategory[] = [
 
 const YEARS: Array<'Todos' | ExtensionCourse['academicYear']> = [
   'Todos',
+  '2026–2027',
   '2025–2026',
   '2024–2025',
   '2023–2024',
@@ -419,6 +420,11 @@ export function ExtensionCoursesSection() {
                         <h3 className="mt-2 font-display text-sm sm:text-base font-semibold text-[#0B1F3A] leading-snug">
                           {course.title}
                         </h3>
+                        {course.description ? (
+                          <p className="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            {course.description}
+                          </p>
+                        ) : null}
                       </div>
                       <p className="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-500 tabular-nums italic">
                         {course.dates}
@@ -482,6 +488,11 @@ export function ExtensionCoursesSection() {
                   <h4 className="mt-2 font-display text-sm sm:text-base font-bold text-[#0B1F3A] leading-snug">
                     {course.title}
                   </h4>
+                  {course.description ? (
+                    <p className="mt-2 text-sm text-slate-600 leading-relaxed">
+                      {course.description}
+                    </p>
+                  ) : null}
                 </div>
                 <p className="mt-4 pt-3 border-t border-slate-200/80 text-xs text-slate-600 tabular-nums italic">
                   {course.dates}
