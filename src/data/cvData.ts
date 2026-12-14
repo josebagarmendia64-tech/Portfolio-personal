@@ -52,7 +52,7 @@ export const PERSONAL_INFO = {
   phoneHref: 'tel:+34677017647',
   email: 'joseba.garmendia64@gmail.com',
   emailHref: 'mailto:joseba.garmendia64@gmail.com',
-  portraitPath: '/assets/joseba-portrait.jpg',
+  portraitPath: '/assets/aistudio/Fotograf_a_para_CV_2026-12-14_2cedd3d9.png',
   cvPdfPath: '/assets/aistudio/Curriculum_Jose_Maria_Garmendia_A4_completo_f2f35fda.pdf',
 };
 
